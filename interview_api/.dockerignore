@@ -1,0 +1,11 @@
+vendor
+var
+node_modules
+.git
+.idea
+.DS_Store
+docker-compose.yml
+docker
+tests
+
+

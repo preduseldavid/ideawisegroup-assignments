@@ -1,0 +1,2 @@
+# Doctrine Migrations bundle is not required for this assignment; disable its config
+# to prevent container errors. If you want migrations, re-enable the bundle and this file.

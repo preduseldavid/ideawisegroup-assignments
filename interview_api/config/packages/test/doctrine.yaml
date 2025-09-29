@@ -1,0 +1,6 @@
+doctrine:
+  dbal:
+    # Use the same database as dev to avoid creating a new DB in CI for simple functional tests
+    dbname_suffix: ''
+
+

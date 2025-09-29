@@ -1,0 +1,18 @@
+when@dev:
+  nelmio_api_doc:
+    documentation:
+      info:
+        title: Interview Users API
+        version: 1.0.0
+        description: Simple JSON API for filtering users
+    areas:
+      default:
+        # Swagger UI controller defaults the area to "default"
+        path_patterns:
+          - ^/api(?!/docs)
+    html_config:
+      swagger_ui_config:
+        # Use system (OS/browser) color scheme for Swagger UI and react to changes
+        onComplete: "function(){var m=window.matchMedia('(prefers-color-scheme: dark)');var apply=function(){document.documentElement.classList.toggle('theme-dark', m.matches)};apply();(m.addEventListener?m.addEventListener('change',apply):m.addListener(apply));}"
+
+
